@@ -1,0 +1,613 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: black;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.nav{
+    width: 100%;
+    min-height: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav p{
+    color: white;
+    font-size: 14px;
+}
+
+.button{
+    width: 322px;
+    height: 50px;
+    border: none;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+header{
+    width: 100%;
+    min-height: 326px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 24px;
+
+    padding: 40px 0;
+
+    border-bottom: 1px dashed white;
+}
+
+header img{
+    width: 322px;
+    height: 322px;
+
+    object-fit: cover;
+}
+
+.header-text{
+    width: 100%;
+    max-width: 668px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+}
+
+.header-subtitle{
+    color: white;
+    font-size: 18px;
+}
+
+h1{
+    color: white;
+    font-size: 96px;
+    font-weight: 500;
+}
+
+
+
+.info-blocks{
+    width: 100%;
+    min-height: 324px;
+
+    display: flex;
+}
+
+.block{
+    width: 50%;
+    padding: 40px;
+
+    color: white;
+}
+
+.block h3{
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.item{
+    margin-bottom: 24px;
+}
+
+.item h4{
+    margin-bottom: 6px;
+    font-size: 20px;
+    font-weight: 400;
+
+    line-height: 140%;
+}
+
+.item span{
+    color: gray;
+    font-size: 14px;
+}
+
+.about-text{
+    width: 100%;
+
+    color: white;
+    font-size: 18px;
+    line-height: 160%;
+}
+.info-block2{
+    width: 100%;
+    min-height: 304px;
+    border-top: 1px dashed #fff;
+    display: flex;
+}
+
+.block2{
+    width: 50%;
+    padding: 40px;
+
+    color: white;
+}
+
+.block2 h3{
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.item1{
+    margin-bottom: 24px;
+}
+
+.item1 h4{
+    margin-bottom: 6px;
+    font-size: 20px;
+    font-weight: 400;
+
+    line-height: 140%;
+
+}
+.ikon {
+  width: 100%;
+  min-height: 94px;
+
+  padding-top: 24px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  overflow-x: auto;
+
+  border-top: 1px dashed rgba(255,255,255,0.15);
+}
+
+.ikon img {
+  width: 154.99px;
+  height: 40px;
+
+  flex-shrink: 0;
+
+  object-fit: contain;
+
+  display: block;
+
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+.ikon img:hover {
+  opacity: 1;
+}
+.foto6 {
+    width: 100%;
+    min-height: 94%;
+    display: flex;
+    justify-content: space-between;
+}
+.projects{
+    width: 100%;
+    min-height: 880px;
+    padding: 60px;
+    border-bottom: 1px dashed white;
+    background: black;
+}
+
+.sate{
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+}
+
+.card{
+    width: 668px;
+    height: 495.33px;
+    background: #111;
+
+    border: 1px solid #2a2a2a;
+
+    border-radius: 24px;
+
+    padding: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    overflow: hidden;
+}
+
+.card-top{
+    color: #9f9f9f;
+
+    font-size: 14px;
+}
+
+.card-image{
+    width: 100%;
+
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+
+    display: block;
+}
+
+.card-bottom{
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.card-title{
+    color: white;
+
+    font-size: 28px;
+
+    margin: 0;
+}
+
+.card-mini{
+   width: 58px;
+    height: 24px;
+    border-radius: 100px;
+    object-fit: cover;
+}
+.contacts {
+    width: 100%;
+    margin: 40px 0;
+    padding: 40px 0;
+}
+.contact {
+    width: 100%;
+    min-height: 100px;
+}
+.grey {
+    color: grey;
+}
+.contact_p {
+    color: #9f9f9f;
+    font-size: 14px;
+}
+.h3-cont {
+    color: white;
+    margin: 0;
+}
+footer {
+    width: 100%;
+    min-height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer p {
+    color: white;
+    font-size: 14px;
+}
+.footer {
+    text-decoration: none;
+    width: 322px;
+    height: 50px;
+    border: none;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+.card {
+    text-decoration: none;
+}
+button {
+    color: white;
+    background: transparent;
+    border: none;
+}
+@media (max-width: 834px) {
+
+    body {
+        background: black;
+    }
+
+    .container {
+        padding: 0 20px;
+    }
+
+
+    .nav {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 0;
+    }
+
+    .button {
+        width: auto;
+        font-size: 14px;
+    }
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        padding: 60px 0;
+    }
+
+    header img {
+        width: 220px;
+        height: 220px;
+    }
+
+    h1 {
+        font-size: 52px;
+        line-height: 1.1;
+    }
+
+    .header-subtitle {
+        font-size: 16px;
+    }
+
+    .info-blocks,
+    .info-block2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .block,
+    .block2 {
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    .item1 h4 {
+        font-size: 16px;
+    }
+
+
+    .foto6 {
+        justify-content: flex-start;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .projects {
+        padding: 60px 0;
+    }
+
+    .sate {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+    }
+
+    .card-image {
+        height: 220px;
+    }
+
+    .card-title {
+        font-size: 20px;
+    }
+    .h3-cont {
+        font-size: 36px;
+    }
+
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+@media (max-width: 390px) {
+
+    .container {
+        padding: 0 14px;
+    }
+
+
+    .nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .nav p {
+        font-size: 12px;
+    }
+
+    .button {
+        width: 100%;
+        max-width: 200px;
+        height: 38px;
+        font-size: 13px;
+    }
+
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 30px 0;
+    }
+
+    header img {
+        width: 160px;
+        height: 160px;
+    }
+
+    .header-subtitle {
+        font-size: 13px;
+    }
+
+    h1 {
+        font-size: 28px;
+        line-height: 1.1;
+    }
+
+
+    .info-blocks,
+    .info-block2 {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .block,
+    .block2 {
+        padding: 16px 0;
+    }
+
+    .block h3,
+    .block2 h3 {
+        font-size: 15px;
+    }
+
+    .item h4,
+    .item1 h4 {
+        font-size: 14px;
+    }
+
+    .item span {
+        font-size: 12px;
+    }
+
+    .about-text {
+        font-size: 14px;
+    }
+
+
+    .foto6 {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .ikon img {
+        width: 90px;
+    }
+
+    /* PROJECTS */
+    .projects {
+        padding: 30px 0;
+    }
+
+    .sate {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .card {
+        padding: 14px;
+        border-radius: 16px;
+    }
+
+    .card-image {
+        height: 160px;
+        border-radius: 12px;
+    }
+
+    .card-title {
+        font-size: 16px;
+    }
+
+    .card-top {
+        font-size: 12px;
+    }
+    .h3-cont {
+        font-size: 24px;
+    }
+
+    .grey {
+        font-size: 14px;
+    }
+
+    .contact_p {
+        font-size: 12px;
+    }
+
+
+    footer {
+        flex-direction: column;
+        gap: 8px;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .footer {
+        font-size: 12px;
+    }
+}
+.nav{
+    position: relative;
+}
+
+.nav-menu{
+    position: absolute;
+
+    top: 70px;
+    right: 0;
+
+    width: 220px;
+
+    background: #111;
+
+    border: 1px solid #333;
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(-10px);
+
+    transition: 0.3s;
+
+    z-index: 1000;
+}
+
+.nav-menu.active{
+    opacity: 1;
+    visibility: visible;
+
+    transform: translateY(0);
+}
+
+.nav-menu a{
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 16px;
+}
+
+.nav-menu a:hover{
+    color: gray;
+}
