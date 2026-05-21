@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 1</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+.header {
+  width: 100%;
+  min-height: 294px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 24px;
+  padding: 40px 0;
+}
+
+.header-left {
+  max-width: 600px;
+}
+
+.header-title {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+
+  color: white;
+}
+
+.header-right {
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.top-text {
+  font-size: 14px;
+  line-height: 1.5;
+
+  color: lightgrey;
+}
+
+.line {
+  width: 100%;
+  border-bottom: 1px dashed white;
+}
+
+.info-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.white-text {
+  font-size: 20px;
+  font-weight: 600;
+
+  color: white;
+}
+
+.grey-text {
+  font-size: 14px;
+  line-height: 1.4;
+
+  color: gray;
+}
+.block1 {
+    width: 100%;
+    min-height: 870px;
+}
+.text-project p {
+    color: white;
+}
+.text-project {
+    width: 100%;
+    min-height: 360px;
+    display: flex;
+    justify-content: space-between;
+}
+.text-project div {
+    flex: 1;
+    padding: 40px 0;
+}
+.text1 {
+    max-width: 668px;
+    gap: 24px;
+}
+.button1 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 148px;
+  height: 48px;
+
+  border: 1px solid white;
+  border-radius: 100px;
+
+  color: white;
+  text-decoration: none;
+
+  font-size: 16px;
+}
+.text2 p {
+    margin-bottom: 20px;
+}
+.text2 {
+    color: white;
+    font-size: 25px;
+}
+.foto_sate {
+    width: 100%;
+    min-height: 1300px;
+}
+.foto_sate1 {
+    width: 100%;
+    min-height: 590px;
+    display: flex;
+    justify-content: center;
+}
+.foto_1 {
+    width: 700px;
+}
+.foto_2{
+    width: 100%;
+}
+.foto_sate2 {
+    padding: 20px 0;
+    width: 100%;
+    min-height: 600px;
+}
+.about_1 {
+  width: 100%;
+  min-height: 485px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 60px;
+}
+
+.scrin_1 {
+  width: 50%;
+}
+
+.scrin_1 img {
+  width: 100%;
+  display: block;
+}
+.scrin_2 h3 {
+    font-size: 60px;
+}
+.scrin_2 {
+  width: 50%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+
+  gap: 24px;
+}
+.button1{
+    background: black;
+    color: white;
+
+}
+.button_1 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 148px;
+  height: 48px;
+
+  border: 1px solid white;
+  border-radius: 100px;
+
+  color: white;
+  text-decoration: none;
+
+  font-size: 16px;
+}
+@media (max-width: 834px) {
+
+    .container{
+        padding: 0 20px;
+    }
+
+    /* NAV */
+    .nav{
+        padding: 20px 0;
+    }
+
+    .nav p{
+        font-size: 13px;
+    }
+
+    /* HEADER */
+    .header2{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 40px;
+        padding: 50px 0;
+    }
+
+    .header-title h1{
+        font-size: 58px;
+        line-height: 1.1;
+    }
+
+    .header-right{
+        max-width: 100%;
+    }
+
+    .top-text{
+        font-size: 15px;
+    }
+
+    .info-list{
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    /* MAIN IMAGE */
+    .block1{
+        min-height: auto;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    /* TEXT PROJECT */
+    .text-project{
+        flex-direction: column;
+        gap: 20px;
+        padding: 40px 0;
+    }
+
+    .text-project div{
+        padding: 0;
+    }
+
+    .text2{
+        font-size: 22px;
+    }
+
+    /* GALLERY */
+    .foto_sate1{
+        flex-direction: column;
+        gap: 20px;
+        min-height: auto;
+    }
+
+    .foto_1{
+        width: 100%;
+    }
+
+    .foto_sate{
+        min-height: auto;
+    }
+
+    .foto_sate2{
+        min-height: auto;
+    }
+
+    /* ABOUT */
+    .about_1{
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px 0;
+    }
+
+    .scrin_1,
+    .scrin_2{
+        width: 100%;
+    }
+
+    .scrin_2 h3{
+        font-size: 44px;
+    }
+
+    /* CONTACT */
+    .contact{
+        min-height: auto;
+    }
+
+    .h3-cont{
+        font-size: 42px;
+    }
+
+    footer{
+        padding: 20px 0;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 390px) {
+
+    .container{
+        padding: 0 14px;
+    }
+
+
+    .nav{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 16px 0;
+    }
+
+    .nav p{
+        font-size: 12px;
+    }
+
+
+    .header2{
+        flex-direction: column;
+        gap: 24px;
+        padding: 30px 0;
+    }
+
+    .header-title h1{
+        font-size: 34px;
+        line-height: 1.1;
+    }
+
+    .top-text{
+        font-size: 13px;
+    }
+
+    .info-list{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .white-text{
+        font-size: 16px;
+    }
+
+    .grey-text{
+        font-size: 12px;
+    }
+
+
+    .block1{
+        width: 100%;
+        min-height: auto;
+    }
+
+    .text-project{
+        flex-direction: column;
+        gap: 16px;
+        padding: 30px 0;
+    }
+
+    .text2{
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .button_1{
+        width: 100%;
+        max-width: 220px;
+        height: 42px;
+        font-size: 14px;
+    }
+
+
+    .foto_sate1{
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .foto_1{
+        width: 100%;
+    }
+
+    .foto_sate2{
+        padding: 14px 0;
+    }
+
+    /* ABOUT */
+    .about_1{
+        flex-direction: column;
+        gap: 24px;
+        padding: 30px 0;
+    }
+
+    .scrin_1,
+    .scrin_2{
+        width: 100%;
+    }
+
+    .scrin_2{
+        gap: 16px;
+    }
+
+    .scrin_2 h3{
+        font-size: 28px;
+    }
+
+    .button1{
+        width: 100%;
+        max-width: 220px;
+        height: 42px;
+        font-size: 14px;
+    }
+    .contacts{
+        margin: 20px 0;
+        padding: 20px 0;
+    }
+
+    .h3-cont{
+        font-size: 28px;
+    }
+
+    .grey{
+        font-size: 16px;
+        word-break: break-word;
+    }
+
+    .contact_p{
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    footer{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 20px 0;
+    }
+
+    footer p{
+        font-size: 12px;
+    }
+
+    .footer{
+        width: auto;
+        height: auto;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav">
+            <p>Ангеліна Реунченко</p>
+            <p>✱Доступна для нових проєктів</p>
+            <button>Меню</button>
+        </nav>
+        <header class="header2">
+            <div class="header-title">
+            <h1>Google forma</h1>
+            </div>
+            <div class="header-right">
+                <h2 class="top-text">Цей проєкт являє собою сучасну вебформу, створену для зручного збору інформації користувачів. Під час розробки основна увага приділялася простому та зрозумілому інтерфейсу, адаптивності й сучасному дизайну. Сайт створений за допомогою HTML5, CSS3 та Flexbox, що забезпечує коректне відображення на різних пристроях. Основною метою проєкту була практика веброзробки та створення зручного інтерфейсу для користувачів.
+</h2>
+                <div class="line"></div>
+                <div class="info-list">
+                    <div class="info-item">
+                        <p class="white-text">Клієнт</p>
+                        <p class="grey-text">Особистий проекст</p>
+                    </div>
+                    <div class="info-item">
+                        <p class="white-text">Послуга</p>
+                        <p class="grey-text">Frontend Design</p>
+                    </div>
+                    <div class="info-item">
+                        <p class="white-text">Рік</p>
+                        <p class="grey-text">2024</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <section>
+        <div>
+            <img class="block1" src="img/forma.jpg">
+        </div>
+    </section>
+    <section class="text-project">
+        <div class="text1">
+            <p>↳Про цей проект</p>
+        </div>
+        <div class="text2">
+            <p>Forma2 — адаптивний вебпроєкт із сучасною формою та мінімалістичним дизайном. Реалізовано зручний інтерфейс, адаптацію під мобільні пристрої та акуратну структуру сторінки. Під час розробки використовувалися HTML, CSS та Flexbox. Особливу увагу приділено візуальному оформленню, розташуванню елементів і зручності користування сайтом. Проєкт створений для покращення навичок frontend-розробки та роботи з адаптивною версткою.</p>
+            <a href="https://gelendvagen1.github.io/forma2/" class="button_1">подивись у живу→</a>
+        </div>
+    </section>
+        <section class="about">
+
+  <div class="about_1">
+
+    <div class="scrin_1">
+      <img src="img/mobile.png" alt="">
+    </div>
+
+    <div class="scrin_2">
+      <p>Наступний Проєкт</p>
+      <h3>Drink2Grow Studio</h3>
+      <button class="button1">
+        Перейти до наступного проекту
+      </button>
+    </div>
+
+  </div>
+
+</section>
+        <div class="contacts">
+            <div class="contact">
+                <p class="contact_p">↳Готові Створювати Враження?</p>
+                <div class="block_contact">
+                <h1 class="h3-cont">Давай колаборацію</h1>
+                <h1 class="grey">ra6597784@gmail.com</h1>
+                </div>
+            </div>
+        </div>
+        <footer>
+            <p>© 2024</p>
+            <p>Instagram • LinkedIn • Behance</p>
+            <a href="#top" class="footer">Повернутися Вгору</a>
+        </footer>
+    </div>
+</body>
+</html>
